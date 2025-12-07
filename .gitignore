@@ -1,0 +1,39 @@
+# Arquivos pesados do HTTrack / cache
+hts-cache/
+hts-log.txt
+backblue.gif
+external.gif
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Mídias gigantes (se não forem necessárias)
+*.zip
+*.rar
+*.7z
+*.mp4
+*.avi
+*.mov
+*.mpeg
+*.webm
+*.mp3
+*.wav
+
+# Backups
+*.tar
+*.gz
+
+# Sistema
+Thumbs.db
+desktop.ini
+
+# Node / Build (se tiver)
+node_modules/
+dist/
+build/
