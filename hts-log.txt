@@ -1,0 +1,16 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 06 Dec 2025 18:07:07 at https://www.doramogo.net/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt_BR, en, *" https://www.doramogo.net/ -O1 "C:\Meus Sites\dorama" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+18:07:26	Warning: 	Retry after error -5 (Unable to get server's address: Este host não é conhecido. ) at link https://analytics.metriko.app/script.js (from https://www.doramogo.net/)
+18:07:26	Warning: 	Link https://www.doramogo.net/search/?q=ola not scanned (follow robots meta tag)
+18:09:52	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://analytics.metriko.app/script.js (from https://www.doramogo.net/)
+18:10:31	Error: 	"Not Found" (404) at link https://www.doramogo.net/assets/images/no_image_available.webp (from https://www.doramogo.net/dorama)
+18:25:47	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://analytics.metriko.app/script.js (from https://www.doramogo.net/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 hours 10 minutes 16 seconds : 12718 links scanned, 12713 files written (403415071 bytes overall) [105734594 bytes received at 25079 bytes/sec], 403051819 bytes transferred using HTTP compression in 12709 files, ratio 22%, 410.1 requests per connection
+(2 errors, 3 warnings, 0 messages)

@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.doramogo.net	TRUE	/	FALSE	1999999999	PHPSESSID	ch2p7qjt7nf0s3qhg6cttjoion
+
